@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Piece - Aventura Pirata</title>
+    
+   
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <
+    <script src="https://cdn.jsdelivr.net/npm/lucide-static@latest/lib/lucide.min.js"></script>
+    
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <script>
+    
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        
+                        'op-blue': {
+                            light: '#a0c4ff', 
+                            DEFAULT: '#4f8cff',
+                            dark: '#003aab',
+                        },
+                        'op-red': {
+                            light: '#ff7b7b',
+                            DEFAULT: '#e63946', 
+                            dark: '#b2000e',
+                        },
+                        'op-straw': '#fff3b0', 
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+   
+        .op-title-one {
+            color: #4f8cff;
+        }
+        .op-title-piece {
+            color: #b30412; 
+        }
+    </style>
+</head>
+<body class="bg-sky-50 font-sans text-slate-800">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto p-4 flex justify-between items-center">
+
+            <a href="#inicio" class="text-3xl font-black">
+                <span class="op-title-one">ONE</span>
+                <span class="op-title-piece">PIECE</span>
+            </a>
+            
+  
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#inicio" class="text-slate-600 hover:text-op-red transition-colors">Inicio</a>
+                <a href="#historia" class="text-slate-600 hover:text-op-red transition-colors">Historia</a>
+                <a href="#personajes" class="text-slate-600 hover:text-op-red transition-colors">Personajes</a>
+                <a href="#mundo" class="bg-op-red text-white px-4 py-2 rounded-full hover:bg-op-red-dark transition-colors font-bold">¡Unirse!</a>
+            </div>
+            
+
+            <button id="menu-btn" class="md:hidden focus:outline-none">
+                <i data-lucide="menu" class="h-6 w-6 text-slate-800"></i>
+            </button>
+        </nav>
+        
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#inicio" class="block px-4 py-3 text-slate-600 hover:bg-sky-100">Inicio</a>
+            <a href="#historia" class="block px-4 py-3 text-slate-600 hover:bg-sky-100">Historia</a>
+            <a href="#personajes" class="block px-4 py-3 text-slate-600 hover:bg-sky-100">Personajes</a>
+            <a href="#arcos" class="block px-4 py-3 text-slate-600 hover:bg-sky-100">Arcos</a>
+            <a href="#mundo" class="block px-4 py-3 text-op-red font-bold hover:bg-red-50">¡Unirse!</a>
+        </div>
+    </header>
+
+    <main>
+
+    
+        <section id="inicio" class="min-h-[70vh] flex flex-col items-center justify-center text-center p-4" style="background: linear-gradient(135deg, #a0c4ff 0%, #e0f7fa 100%);">
+            <div class="container mx-auto">
+                <!-- Icono de ancla -->
+                <i data-lucide="anchor" class="h-16 w-16 text-op-red-dark mx-auto"></i>
+                
+                <h1 class="text-4xl md:text-6xl font-black text-slate-900 mt-4">
+                    ¡El tesoro <span class="text-op-red">One Piece</span> existe!
+                </h1>
+                <p class="text-lg md:text-xl text-slate-700 mt-4 max-w-2xl mx-auto">
+                    Únete a Luffy y a los Sombreros de Paja en la búsqueda épica para encontrar el legendario tesoro y convertirse en el Rey de los Piratas.
+                </p>
+                <!-- Placeholder de imagen simulando el barco -->
+                <img src="imagenes/nico-bechennec-shousand-sunny.jpg" 
+                     alt="Silueta del Thousand Sunny" 
+                     class="mt-8 rounded-lg shadow-xl mx-auto w-full max-w-3xl"
+                     onerror="this.src='https://placehold.co/800x400/ffffff/e63946?text=Barco+Pirata'">
+            </div>
+        </section>
+
+        <section id="historia" class="py-20 bg-sky-100">
+            <div class="container mx-auto px-4 max-w-3xl text-center">
+                <i data-lucide="scroll" class="h-12 w-12 text-op-blue-dark mx-auto"></i>
+                <h2 class="text-3xl font-bold text-center my-4">
+                    La <span class="text-op-blue-dark">Historia</span> del Siglo
+                </h2>
+                <p class="text-lg text-slate-700 leading-relaxed">
+                    La leyenda comienza con la ejecución de Gol D. Roger, el Rey de los Piratas. Antes de morir, anunció que su gran tesoro, el <strong>One Piece</strong>, estaba escondido en el 'Grand Line'. Veintidós años después, Monkey D. Luffy, un joven con un cuerpo de goma, se embarca en una aventura épica para encontrarlo y convertirse en el nuevo Rey de los Piratas, reuniendo por el camino a una tripulación inolvidable.
+                </p>
+            </div>
+        </section>
+
+        <section id="personajes" class="py-20 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12">
+                    Conoce a la <span class="text-op-red">Tripulación</span>
+                </h2>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                  
+                    <div class="bg-sky-50 rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105 duration-300">
+                        <img src="imagenes/l.jpg" 
+                             alt="Monkey D. Luffy" 
+                             class="w-full h-48 object-cover"
+                             onerror="this.src='https://placehold.co/400x300/e63946/ffffff?text=Capitan'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900">Monkey D. Luffy</h3>
+                            <p class="text-op-red font-semibold">Capitán</p>
+                            <p class="text-sm text-slate-600 mt-2">Usuario de la Gomu Gomu no Mi. Su sueño es ser el Rey de los Piratas.</p>
+                            <i data-lucide="user-round" class="h-5 w-5 text-op-red mt-3"></i>
+                        </div>
+                    </div>
+                    
+                  
+                    <div class="bg-sky-50 rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105 duration-300">
+                        <img src="imagenes/z.jpg" 
+                             alt="Roronoa Zoro" 
+                             class="w-full h-48 object-cover"
+                             onerror="this.src='https://placehold.co/400x300/2a9d8f/ffffff?text=Espadachin'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900">Roronoa Zoro</h3>
+                            <p class="text-green-700 font-semibold">Espadachín</p>
+                            <p class="text-sm text-slate-600 mt-2">Maestro del Santoryu (Estilo de Tres Espadas). Quiere ser el mejor espadachín del mundo.</p>
+                            <i data-lucide="swords" class="h-5 w-5 text-green-700 mt-3"></i>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-sky-50 rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105 duration-300">
+                        <img src="imagenes/na.webp" 
+                             alt="Nami" 
+                             class="w-full h-48 object-cover"
+                             onerror="this.src='https://placehold.co/400x300/f4a261/ffffff?text=Navegante'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900">Nami</h3>
+                            <p class="text-orange-600 font-semibold">Navegante</p>
+                            <p class="text-sm text-slate-600 mt-2">Experta en meteorología y cartografía. Su sueño es dibujar un mapa del mundo.</p>
+                            <i data-lucide="map" class="h-5 w-5 text-orange-600 mt-3"></i>
+                        </div>
+                    </div>
+
+                   
+                    <div class="bg-sky-50 rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105 duration-300">
+                        <img src="imagenes/s.jpg" 
+                             alt="Sanji" 
+                             class="w-full h-48 object-cover"
+                             onerror="this.src='https://placehold.co/400x300/003aab/ffffff?text=Cocinero'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900">Sanji</h3>
+                            <p class="text-blue-800 font-semibold">Cocinero</p>
+                            <p class="text-sm text-slate-600 mt-2">Maestro de la cocina y del "Estilo de Pierna Negra". Busca el legendario mar "All Blue".</p>
+                            <i data-lucide="chef-hat" class="h-5 w-5 text-blue-800 mt-3"></i>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-sky-50 rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105 duration-300">
+                        <img src="imagenes/u.jpg" 
+                             alt="Usopp" 
+                             class="w-full h-48 object-cover"
+                             onerror="this.src='https://placehold.co/400x300/c9a400/ffffff?text=Francotirador'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900">Usopp</h3>
+                            <p class="text-yellow-700 font-semibold">Francotirador</p>
+                            <p class="text-sm text-slate-600 mt-2">Un mentiroso cobarde pero leal con una puntería infalible. Sueña con ser un valiente guerrero del mar.</p>
+                            <i data-lucide="crosshair" class="h-5 w-5 text-yellow-700 mt-3"></i>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-sky-50 rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105 duration-300">
+                        <img src="imagenes/one-piece-bounty-wanted-chopper-design-template-dbf3e941261ba7cd1c85c41140b4029c_screen.jpg" 
+                             alt="Tony Tony Chopper" 
+                             class="w-full h-48 object-cover"
+                             onerror="this.src='https://placehold.co/400x300/e895b1/ffffff?text=Medico'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900">Tony Tony Chopper</h3>
+                            <p class="text-pink-600 font-semibold">Médico</p>
+                            <p class="text-sm text-slate-600 mt-2">Un reno que comió la Hito Hito no Mi. Quiere encontrar la cura para todas las enfermedades.</p>
+                            <i data-lucide="briefcase-medical" class="h-5 w-5 text-pink-600 mt-3"></i>
+                        </div>
+                    </div>
+
+                    
+                    <div class="bg-sky-50 rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105 duration-300">
+                        <img src="imagenes/ni.jpg" 
+                             alt="Nico Robin" 
+                             class="w-full h-48 object-cover"
+                             onerror="this.src='https://placehold.co/400x300/8a2be2/ffffff?text=Arqueologa'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900">Nico Robin</h3>
+                            <p class="text-purple-700 font-semibold">Arqueóloga</p>
+                            <p class="text-sm text-slate-600 mt-2">La única superviviente de Ohara. Busca el Río Poneglyph para descubrir la verdadera historia.</p>
+                            <i data-lucide="book-marked" class="h-5 w-5 text-purple-700 mt-3"></i>
+                        </div>
+                    </div>
+
+                   
+                    <div class="bg-sky-50 rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105 duration-300">
+                        <img src="imagenes/one-piece-bounty-wanted-chopper-design-template-dbf3e941261ba7cd1c85c41140b4029c_screen.jpg" 
+                             alt="Franky" 
+                             class="w-full h-48 object-cover"
+                             onerror="this.src='https://placehold.co/400x300/4682b4/ffffff?text=Carpintero'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900">Franky</h3>
+                            <p class="text-blue-600 font-semibold">Carpintero</p>
+                            <p class="text-sm text-slate-600 mt-2">Un cyborg y carpintero naval que construyó el Thousand Sunny. Su sueño es navegar en su barco.</p>
+                            <i data-lucide="hammer" class="h-5 w-5 text-blue-600 mt-3"></i>
+                        </div>
+                    </div>
+
+                
+                    <div class="bg-sky-50 rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105 duration-300">
+                        <img src="imagenes/static-assets-upload7807315518470033620.png" 
+                             alt="Brook" 
+                             class="w-full h-48 object-cover"
+                             onerror="this.src='https://placehold.co/400x300/333333/ffffff?text=Musico'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900">Brook</h3>
+                            <p class="text-gray-800 font-semibold">Músico</p>
+                            <p class="text-sm text-slate-600 mt-2">Un esqueleto viviente gracias a la Yomi Yomi no Mi. Quiere reencontrarse con Laboon.</p>
+                            <i data-lucide="music" class="h-5 w-5 text-gray-800 mt-3"></i>
+                        </div>
+                    </div>
+
+                  
+                    <div class="bg-sky-50 rounded-lg shadow-lg overflow-hidden transition-transform hover:scale-105 duration-300">
+                        <img src="imagenes/j.jpg" 
+                             alt="Jinbe" 
+                             class="w-full h-48 object-cover"
+                             onerror="this.src='https://placehold.co/400x300/005f73/ffffff?text=Timonel'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-slate-900">Jinbe</h3>
+                            <p class="text-teal-800 font-semibold">Timonel</p>
+                            <p class="text-sm text-slate-600 mt-2">Un gyojin (hombre-pez) y maestro del Karate Gyojin. Un timonel experto que guía el barco.</p>
+                            <i data-lucide="ship-wheel" class="h-5 w-5 text-teal-800 mt-3"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+     
+        <section id="mundo" class="py-20 text-center" style="background: linear-gradient(135deg, #e0f7fa 0%, #a0c4ff 100%);">
+            <h2 class="text-3xl font-bold text-slate-900">El Vasto Mundo del <span class="op-title-one">Grand Line</span></h2>
+            <p class="text-slate-700 mt-4 max-w-xl mx-auto px-4">Desde las Frutas del Diablo hasta los Shichibukai y los Yonko, el mundo de One Piece es inmenso y está lleno de misterios.</p>
+            <i data-lucide="globe-2" class="h-12 w-12 text-op-blue-dark mx-auto mt-6"></i>
+        </section>
+
+    </main>
+
+ 
+    <footer class="bg-slate-900 text-white p-8">
+        <div class="container mx-auto text-center">
+            <p class="font-bold text-xl">
+                <span class="op-title-one">ONE</span><span class="op-title-piece">PIECE</span> Fan Page
+            </p>
+            <p class="text-slate-400 text-sm mt-2">
+                Creado con fines demostrativos. One Piece © Eiichiro Oda / Shueisha, Toei Animation.
+            </p>
+           
+            <div class="flex justify-center space-x-6 mt-6">
+                <a href="#" class="text-slate-400 hover:text-op-red-light transition-colors"><i data-lucide="twitter" class="h-6 w-6"></i></a>
+                <a href="#" class="text-slate-400 hover:text-op-red-light transition-colors"><i data-lucide="instagram" class="h-6 w-6"></i></a>
+                <a href="#" class="text-slate-400 hover:text-op-red-light transition-colors"><i data-lucide="youtube" class="h-6 w-6"></i></a>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script>
+        
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            
+            mobileMenu.classList.toggle('hidden');
+            
+           
+            const icon = menuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.setAttribute('data-lucide', 'menu');
+            } else {
+                icon.setAttribute('data-lucide', 'x');
+            }
+           
+            lucide.createIcons();
+        });
+
+        
+        lucide.createIcons();
+    </script>
+</body>
+</html>       
+
